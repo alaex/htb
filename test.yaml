@@ -1,0 +1,25 @@
+# Simple App Configuration
+app:
+  name: My App
+  version: "1.0.0"
+  debug: false
+
+server:
+  host: localhost
+  port: 8080
+
+database:
+  host: localhost
+  port: 5432
+  name: mydb
+  username: admin
+
+features:
+  dark_mode: true
+  notifications: true
+  max_upload_size_mb: 10
+
+allowed_languages:
+  - en
+  - fr
+  - es
